@@ -1,0 +1,37 @@
+
+
+int i = 0, totaltpackettosend, packetHassent; windowsize;
+
+printf("Enter Size of a packet to send");
+scanf("%d", &totaltpackettosend);
+printf("enter window size\n");
+scanf("%d", &windowsize);
+
+while (totaltpackettosend >= packetHassent)
+{
+
+	//MAx skicka antal packet som windwsize
+	for (i < windowsize; i++)
+	{
+		printf("Packet %d is sent.\n", packetHassent);
+		//************* lägger in de som vi sänder server och vi skickar 
+		// packetHassent++
+
+	}
+
+	/*{få medelande från server
+		// ack = " medelande från servern";
+
+	i--;	
+	}*/
+
+
+	//Vilka packet som har kommit fram 
+	if (deliveredpacket = ack)
+	{
+
+		deliveredpacket++
+			packetHassent = ack
+	}
+
+}
